@@ -1,87 +1,102 @@
 # 👨‍💻 Pietro Simione Cunha
-
-### Data Engineering Student | SQL | Python | Data & Automation
-
----
-
-## 🚀 Sobre mim
-
-Sou estudante de **Cibersegurança** e atualmente estou direcionando minha carreira para a área de **Engenharia de Dados**.
-
-Estou construindo minha base em **SQL, Python, bancos de dados, APIs e automação**, com foco em coleta, transformação e organização de dados.
-
-Minha formação em cibersegurança me proporciona uma base sólida em redes, sistemas e segurança da informação, complementando minha visão técnica no universo de dados.
+Cybersecurity Student • Ethical Hacking • Red Team • Offensive Security
 
 ---
 
-## 🎓 Formação
+# 🚀 About Me
 
-🎓 Graduação em **Cibersegurança** *(em andamento)*
+Sou estudante de Cibersegurança, focado em construir uma carreira em Ethical Hacking com especialização futura em Red Team.
 
----
+Tenho desenvolvido conhecimentos em Redes, Linux, Pentest, Enumeração, Web Security e Análise de Vulnerabilidades, combinando teoria com prática em laboratórios.
 
-## 🎯 Objetivos
-
-- Data Engineering
-- ETL Pipelines
-- Data Analysis
-- Data Modeling
-- Data Automation
-- Cloud Data Solutions
+Atualmente pratico em ambientes da TryHackMe e estudo Python e SQL para automação, análise e apoio em segurança ofensiva.
 
 ---
 
-## 🛠️ Stack & Skills
+# 🎓 Education
 
-### 💻 Programação
-- Python (Básico)
-- SQL (Básico)
-
-### 🗄️ Banco de Dados
-- MySQL (Básico)
-- SQLite (Básico)
-- Modelagem de Dados (Básico)
-
-### 🔄 Dados & Automação
-- ETL Concepts (Básico)
-- APIs REST (Básico)
-- Data Manipulation (Aprendendo)
-
-### 🌐 Redes
-- TCP/IP (Intermediário)
-- VLANs (Básico)
-- SNMP (Básico)
-- NetFlow (Básico)
-
-### 🐧 Sistemas
-- Linux (Básico)
+🎓 Bachelor's Degree in Cybersecurity
+📍 In Progress
 
 ---
 
-## 📚 Certificações e Cursos
+# 🎯 Focus Areas
 
-✔ Curso Completo em Cyber Security – Segurança da Informação  
-✔ Fundamentos de Ethical Hacking e Pentest do ZERO na Prática  
-✔ Curso de Python do básico ao avançado *(em andamento)*  
-✔ Curso de SQL *(em andamento)*
-
----
-
-## 📈 Atualmente estudando
-
-- SQL Avançado
-- Python para Dados
-- ETL Pipelines
-- APIs e Integrações
-- Data Modeling
-- Data Warehousing
+→ Ethical Hacking
+→ Red Team
+→ Pentest
+→ Web Security
+→ Vulnerability Assessment
+→ Offensive Security
 
 ---
 
-## 📫 Contato
+# 🛠️ Tech Stack
+🔐 Cybersecurity
+• Vulnerability Assessment
+• Pentest Fundamentals
+• Defensive Security Fundamentals
+• Enumeration
+• OSINT
+• Web Security Basics
 
-GitHub: github.com/simionepietro-ui  
-LinkedIn: www.linkedin.com/in/pietro-simione
+# 💻 Programming
+• Python (Basic)
+• SQL (Basic)
+• Bash (Basic)
 
 ---
 
+# 🌐 Networking
+
+• TCP/IP (Intermediate)
+• VLANs (Basic)
+• SNMP (Basic)
+• NetFlow (Basic)
+• Wireshark (Basic)
+• SSH / VPN (Basic)
+
+---
+
+# 🐧 Operating Systems
+• Linux (Basic)
+• Windows (Basic)
+
+# 📚 Courses & Certifications
+
+✔ Complete Cyber Security Course — Information Security
+✔ Ethical Hacking & Pentest Fundamentals
+✔ Python Course (In Progress)
+✔ SQL Course (In Progress)
+✔ Practical Labs on TryHackMe
+
+---
+
+# 🧠 Labs Completed
+• Linux Fundamentals
+• Pentesting Fundamentals
+• Defensive Security Intro
+• Search Skills
+• Offensive Security Intro
+• Pyrat
+• Pickle Rick
+
+---
+
+# 📈 Currently Learning
+• Linux Privilege Escalation
+• Web Exploitation
+• Python Automation
+• SQL Injection
+• Vulnerability Analysis
+• Offensive Security Methodologies
+
+# 🌐 Connect With Me
+
+---
+
+GitHub
+github.com/simionepietro-ui
+
+LinkedIn
+www.linkedin.com/in/pietro-simione
